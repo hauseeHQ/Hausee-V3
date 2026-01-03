@@ -1,0 +1,4 @@
+project_id = "owedysltklboicnqcxvo"
+
+[functions.send-cobuyer-invitation]
+verify_jwt = true
